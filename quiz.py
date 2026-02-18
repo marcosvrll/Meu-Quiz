@@ -6,7 +6,7 @@ if anwser_user != "S":
     quit()
 
 print("Começando...")
-print("Quem é melhor jogador da história?\n( Pelé\n(b) Maradona\n(c) Messi\n(d) Cristiano Ronaldo")
+print("Quem é melhor jogador da história?\n(a) Pelé\n(b) Maradona\n(c) Messi\n(d) Cristiano Ronaldo")
 anwser_1 = input("Resposta: ")
 
 if anwser_1 == "a":
